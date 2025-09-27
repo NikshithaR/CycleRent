@@ -1,0 +1,72 @@
+{
+  "source": "/Users/teddy/Documents/hehe/cycle/cycle/peakhourpredictionview.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Rental Status",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 16
+        }
+      },
+      {
+        "comment": "",
+        "key": "Current Status",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Peak hour detected",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 58
+        }
+      },
+      {
+        "comment": "",
+        "key": "Good time to rent",
+        "location": {
+          "startingColumn": 42,
+          "startingLine": 74
+        }
+      },
+      {
+        "comment": "",
+        "key": "Suggested time: %@",
+        "location": {
+          "startingColumn": 50,
+          "startingLine": 68
+        }
+      },
+      {
+        "comment": "",
+        "key": "Today's recommendations",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 90
+        }
+      },
+      {
+        "comment": "",
+        "key": "Last updated: %@",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 118
+        }
+      },
+      {
+        "comment": "",
+        "key": "Checking rental status...",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 135
+        }
+      }
+    ]
+  },
+  "version": 1
+}

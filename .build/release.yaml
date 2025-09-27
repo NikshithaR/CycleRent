@@ -1,0 +1,83 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "CycleApp-arm64-apple-macosx15.0-release.dylib": ["<CycleApp-arm64-apple-macosx15.0-release.dylib>"]
+  "CycleApp-arm64-apple-macosx15.0-release.module": ["<CycleApp-arm64-apple-macosx15.0-release.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<CycleApp-arm64-apple-macosx15.0-release.dylib>","<CycleApp-arm64-apple-macosx15.0-release.module>"]
+  "test": ["<CycleApp-arm64-apple-macosx15.0-release.dylib>","<CycleApp-arm64-apple-macosx15.0-release.module>"]
+default: "main"
+nodes:
+  "/Users/teddy/Documents/hehe/cycle/cycle/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+commands:
+  "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/teddy/Documents/hehe/cycle/cycle/ContentView.swift","/Users/teddy/Documents/hehe/cycle/cycle/HomeScreenView.swift","/Users/teddy/Documents/hehe/cycle/cycle/MyRentalsView.swift","/Users/teddy/Documents/hehe/cycle/cycle/PeakHourPredictor.swift","/Users/teddy/Documents/hehe/cycle/cycle/ProfileView.swift","/Users/teddy/Documents/hehe/cycle/cycle/RentalManager.swift","/Users/teddy/Documents/hehe/cycle/cycle/cycleApp.swift","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/DerivedSources/resource_bundle_accessor.swift"]
+    outputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/sources"]
+    description: "Write auxiliary file /Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/sources"
+
+  "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/ContentView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/HomeScreenView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/MyRentalsView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/PeakHourPredictor.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/ProfileView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/RentalManager.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/cycleApp.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/resource_bundle_accessor.swift.o"]
+    outputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.product/Objects.LinkFileList"
+
+  "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp_CycleApp.bundle/Assets.xcassets":
+    tool: copy-tool
+    inputs: ["/Users/teddy/Documents/hehe/cycle/cycle/Assets.xcassets/"]
+    outputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp_CycleApp.bundle/Assets.xcassets/"]
+    description: "Copying /Users/teddy/Documents/hehe/cycle/cycle/Assets.xcassets"
+
+  "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp_CycleApp.bundle/Info.plist":
+    tool: copy-tool
+    inputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/Info.plist"]
+    outputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp_CycleApp.bundle/Info.plist"]
+    description: "Copying /Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/Info.plist"
+
+  "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+
+  "<CycleApp-arm64-apple-macosx15.0-release.dylib>":
+    tool: phony
+    inputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/libCycleApp.dylib"]
+    outputs: ["<CycleApp-arm64-apple-macosx15.0-release.dylib>"]
+
+  "<CycleApp-arm64-apple-macosx15.0-release.module>":
+    tool: phony
+    inputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/ContentView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/HomeScreenView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/MyRentalsView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/PeakHourPredictor.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/ProfileView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/RentalManager.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/cycleApp.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/resource_bundle_accessor.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/Modules/CycleApp.swiftmodule"]
+    outputs: ["<CycleApp-arm64-apple-macosx15.0-release.module>"]
+
+  "C.CycleApp-arm64-apple-macosx15.0-release.dylib":
+    tool: shell
+    inputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/ContentView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/HomeScreenView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/MyRentalsView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/PeakHourPredictor.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/ProfileView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/RentalManager.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/cycleApp.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/resource_bundle_accessor.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.product/Objects.LinkFileList"]
+    outputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/libCycleApp.dylib"]
+    description: "Linking ./.build/arm64-apple-macosx/release/libCycleApp.dylib"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-L","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release","-o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/libCycleApp.dylib","-module-name","CycleApp","-Xlinker","-no_warn_duplicate_libraries","-emit-library","-Xlinker","-install_name","-Xlinker","@rpath/libCycleApp.dylib","-Xlinker","-dead_strip","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.product/Objects.LinkFileList","-target","arm64-apple-macosx14.0","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g"]
+
+  "C.CycleApp-arm64-apple-macosx15.0-release.module":
+    tool: shell
+    inputs: ["/Users/teddy/Documents/hehe/cycle/cycle/ContentView.swift","/Users/teddy/Documents/hehe/cycle/cycle/HomeScreenView.swift","/Users/teddy/Documents/hehe/cycle/cycle/MyRentalsView.swift","/Users/teddy/Documents/hehe/cycle/cycle/PeakHourPredictor.swift","/Users/teddy/Documents/hehe/cycle/cycle/ProfileView.swift","/Users/teddy/Documents/hehe/cycle/cycle/RentalManager.swift","/Users/teddy/Documents/hehe/cycle/cycle/cycleApp.swift","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/DerivedSources/resource_bundle_accessor.swift","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt","<CycleApp-arm64-apple-macosx15.0-release.module-resources>","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/sources"]
+    outputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/ContentView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/HomeScreenView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/MyRentalsView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/PeakHourPredictor.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/ProfileView.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/RentalManager.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/cycleApp.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/resource_bundle_accessor.swift.o","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/Modules/CycleApp.swiftmodule"]
+    description: "Compiling Swift Module 'CycleApp' (8 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","CycleApp","-emit-dependencies","-emit-module","-emit-module-path","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/Modules/CycleApp.swiftmodule","-output-file-map","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/output-file-map.json","-parse-as-library","-whole-module-optimization","-num-threads","8","-c","@/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/sources","-I","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/Modules","-target","arm64-apple-macosx14.0","-whole-module-optimization","-num-threads","8","-serialize-diagnostics","-O","-j8","-DSWIFT_PACKAGE","-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE","-module-cache-path","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp.build/include/CycleApp-Swift.h","-color-diagnostics","-swift-version","5","-warnings-as-errors","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","cycle"]
+
+  "CycleApp-arm64-apple-macosx15.0-release.module-resources":
+    tool: phony
+    inputs: ["/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp_CycleApp.bundle/Assets.xcassets/","/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/release/CycleApp_CycleApp.bundle/Info.plist"]
+    outputs: ["<CycleApp-arm64-apple-macosx15.0-release.module-resources>"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/teddy/Documents/hehe/cycle/cycle/","/Users/teddy/Documents/hehe/cycle/Package.swift","/Users/teddy/Documents/hehe/cycle/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

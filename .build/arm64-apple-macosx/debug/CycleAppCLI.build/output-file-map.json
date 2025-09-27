@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleAppCLI.build/master.swiftdeps"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cli/main.swift": {
+    "dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleAppCLI.build/main.d",
+    "object": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleAppCLI.build/main.swift.o",
+    "swiftmodule": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleAppCLI.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleAppCLI.build/main.swiftdeps",
+    "diagnostics": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleAppCLI.build/main.dia"
+  }
+}

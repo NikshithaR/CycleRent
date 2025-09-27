@@ -1,0 +1,81 @@
+{
+  "" : {
+    "const-values" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle-primary.swiftconstvalues",
+    "dependencies" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle-primary.d",
+    "diagnostics" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle-primary.dia",
+    "emit-module-dependencies" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle-primary-emit-module.dia",
+    "pch" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle-primary.swiftdeps"
+  },
+  "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/BikeDetailsView.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/BikeDetailsView.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/BikeDetailsView.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/BikeDetailsView.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/ContentView.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/DateExtensions.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/DateExtensions.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/DateExtensions.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/DateExtensions.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/HomeScreenView.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/HomeScreenView.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/HomeScreenView.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/HomeScreenView.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/LoginView.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/LoginView.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/LoginView.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/LoginView.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/MapView.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/MapView.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/MapView.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/MapView.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/MyRentalsView.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/MyRentalsView.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/MyRentalsView.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/MyRentalsView.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/PeakHourModel.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/PeakHourModel.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/PeakHourModel.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/PeakHourModel.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/ProfileView.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/ProfileView.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/ProfileView.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/ProfileView.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/RentalManager.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/RentalManager.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/RentalManager.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/RentalManager.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/UnlockBikeView.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/UnlockBikeView.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/UnlockBikeView.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/UnlockBikeView.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/cycleApp.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycleApp.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycleApp.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycleApp.o"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/peakhourpredictionview.swift" : {
+    "index-unit-output-path" : "/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/peakhourpredictionview.o",
+    "llvm-bc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/peakhourpredictionview.bc",
+    "object" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/peakhourpredictionview.o"
+  }
+}

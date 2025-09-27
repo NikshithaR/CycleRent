@@ -1,0 +1,12 @@
+{
+  "/Users/teddy/Documents/hehe/cycle/cycle/BikeDetailsView.swift" : {
+    "abi-baseline-json" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle.abi.json",
+    "const-values" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle-primary.swiftconstvalues",
+    "dependencies" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle-primary.d",
+    "diagnostics" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle-primary.dia",
+    "objc-header" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle-Swift.h",
+    "swiftdoc" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle.swiftdoc",
+    "swiftmodule" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle.swiftmodule",
+    "swiftsourceinfo" : "/Users/teddy/Documents/hehe/cycle/build/cycle.build/Release-iphoneos/cycle.build/Objects-normal/arm64/cycle.swiftsourceinfo"
+  }
+}

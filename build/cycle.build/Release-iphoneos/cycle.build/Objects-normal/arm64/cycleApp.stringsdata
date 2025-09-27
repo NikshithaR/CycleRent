@@ -1,0 +1,72 @@
+{
+  "source": "/Users/teddy/Documents/hehe/cycle/cycle/cycleApp.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Home",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 21
+        }
+      },
+      {
+        "comment": "",
+        "key": "Map",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rentals",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 29
+        }
+      },
+      {
+        "comment": "",
+        "key": "Profile",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 33
+        }
+      },
+      {
+        "comment": "",
+        "key": "Home",
+        "location": {
+          "startingColumn": 1,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Map",
+        "location": {
+          "startingColumn": 1,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Rentals",
+        "location": {
+          "startingColumn": 1,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Profile",
+        "location": {
+          "startingColumn": 1,
+          "startingLine": 46
+        }
+      }
+    ]
+  },
+  "version": 1
+}

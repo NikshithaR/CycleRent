@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/teddy/Documents/hehe/cycle/build/Release-iphoneos/cycle.app/cycle'
+relocations:     []
+...

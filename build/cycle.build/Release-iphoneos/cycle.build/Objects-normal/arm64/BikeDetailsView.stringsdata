@@ -1,0 +1,96 @@
+{
+  "source": "/Users/teddy/Documents/hehe/cycle/cycle/BikeDetailsView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Includes helmet",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 93
+        }
+      },
+      {
+        "comment": "",
+        "key": "Peak price",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "Non-peak price",
+        "location": {
+          "startingColumn": 62,
+          "startingLine": 75
+        }
+      },
+      {
+        "comment": "",
+        "key": "¥%@/hour",
+        "location": {
+          "startingColumn": 38,
+          "startingLine": 68
+        }
+      },
+      {
+        "comment": "",
+        "key": "%@ ¥%@/hour",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Features",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 101
+        }
+      },
+      {
+        "comment": "",
+        "key": "Available for rental",
+        "location": {
+          "startingColumn": 54,
+          "startingLine": 116
+        }
+      },
+      {
+        "comment": "",
+        "key": "Currently rented",
+        "location": {
+          "startingColumn": 79,
+          "startingLine": 116
+        }
+      },
+      {
+        "comment": "",
+        "key": "Location",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 123
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cancel",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 137
+        }
+      },
+      {
+        "comment": "",
+        "key": "Book Now",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 157
+        }
+      }
+    ]
+  },
+  "version": 1
+}

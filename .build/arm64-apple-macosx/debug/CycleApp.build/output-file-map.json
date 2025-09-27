@@ -1,0 +1,75 @@
+{
+  "": {
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/master.swiftdeps"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/ContentView.swift": {
+    "dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/ContentView.d",
+    "object": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/ContentView.swift.o",
+    "swiftmodule": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/ContentView.dia"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/HomeScreenView.swift": {
+    "dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/HomeScreenView.d",
+    "object": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/HomeScreenView.swift.o",
+    "swiftmodule": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/HomeScreenView~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/HomeScreenView.swiftdeps",
+    "diagnostics": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/HomeScreenView.dia"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/MyRentalsView.swift": {
+    "dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/MyRentalsView.d",
+    "object": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/MyRentalsView.swift.o",
+    "swiftmodule": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/MyRentalsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/MyRentalsView.swiftdeps",
+    "diagnostics": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/MyRentalsView.dia"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/PeakHourPredictionDemo.swift": {
+    "dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/PeakHourPredictionDemo.d",
+    "object": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/PeakHourPredictionDemo.swift.o",
+    "swiftmodule": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/PeakHourPredictionDemo~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/PeakHourPredictionDemo.swiftdeps",
+    "diagnostics": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/PeakHourPredictionDemo.dia"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/PeakHourPredictor.swift": {
+    "dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/PeakHourPredictor.d",
+    "object": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/PeakHourPredictor.swift.o",
+    "swiftmodule": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/PeakHourPredictor~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/PeakHourPredictor.swiftdeps",
+    "diagnostics": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/PeakHourPredictor.dia"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/ProfileView.swift": {
+    "dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/ProfileView.d",
+    "object": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/ProfileView.swift.o",
+    "swiftmodule": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/ProfileView~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/ProfileView.swiftdeps",
+    "diagnostics": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/ProfileView.dia"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/RentalManager.swift": {
+    "dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/RentalManager.d",
+    "object": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/RentalManager.swift.o",
+    "swiftmodule": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/RentalManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/RentalManager.swiftdeps",
+    "diagnostics": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/RentalManager.dia"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/SyntheticDataGenerator.swift": {
+    "dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/SyntheticDataGenerator.d",
+    "object": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/SyntheticDataGenerator.swift.o",
+    "swiftmodule": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/SyntheticDataGenerator~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/SyntheticDataGenerator.swiftdeps",
+    "diagnostics": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/SyntheticDataGenerator.dia"
+  },
+  "/Users/teddy/Documents/hehe/cycle/cycle/cycleApp.swift": {
+    "dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/cycleApp.d",
+    "object": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/cycleApp.swift.o",
+    "swiftmodule": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/cycleApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/cycleApp.swiftdeps",
+    "diagnostics": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/cycleApp.dia"
+  },
+  "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/DerivedSources/resource_bundle_accessor.swift": {
+    "dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/resource_bundle_accessor.d",
+    "object": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/resource_bundle_accessor.swift.o",
+    "swiftmodule": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/resource_bundle_accessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/resource_bundle_accessor.swiftdeps",
+    "diagnostics": "/Users/teddy/Documents/hehe/cycle/.build/arm64-apple-macosx/debug/CycleApp.build/resource_bundle_accessor.dia"
+  }
+}
